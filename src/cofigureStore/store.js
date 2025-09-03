@@ -1,4 +1,4 @@
-import {createStore} from "../redux/CreateStore.js";
+import {createStore} from "redux";
 import {accountReducer} from "../reducer/accountReducer.js";
 
 const initialStore = {
